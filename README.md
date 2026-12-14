@@ -54,6 +54,7 @@ Businesses place delivery orders on the web, the system groups them and picks ve
 
 ### 2. Riff: Social Media Platform *(Mar 2026 – May 2026)*
 > Posts, 24-hour stories and instant messaging | Role: Full-Stack Developer
+> 🔗 [Backend](https://github.com/nhnn3106/ott-backend) | [Web](https://github.com/nhnn3106/ott-frontend-web) | [Mobile](https://github.com/nhnn3106/ott-frontend-moblie)
 
 - **Tech Stack:** Spring Boot, Node.js, Express.js, RabbitMQ, Redis, AWS S3, React, React Native
 - Split the backend into Auth, Media and Notification services connected by RabbitMQ events, for example notifying friends when someone publishes a story.
