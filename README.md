@@ -85,8 +85,8 @@ Businesses place delivery orders on the web, the system groups them and picks ve
 | Domain | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | Java, JavaScript, TypeScript, Python |
-| **Backend & Frontend** | Spring Boot, NestJS, Node.js, FastAPI, React, Next.js, React Native (Expo) |
-| **Data & Messaging** | PostgreSQL, MongoDB, Redis, RabbitMQ |
+| **Backend & Frontend** | Spring Boot, NestJS, Node.js, FastAPI, React, Next.js, React Native (Expo), Vite, Tailwind CSS |
+| **Data & Messaging** | PostgreSQL, MariaDB, MongoDB, Redis, RabbitMQ |
 | **Architecture** | Microservices, event-driven design, WebSockets, WebRTC, Google OR-Tools (VRP), OSRM |
 | **Cloud & DevOps** | AWS (EC2, S3), Docker, Nginx, GitHub Actions, JMeter, Git, Postman |
 | **AI** | Google ADK, Gemini, Pydantic |
