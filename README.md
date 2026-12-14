@@ -66,6 +66,20 @@ Businesses place delivery orders on the web, the system groups them and picks ve
 
 ---
 
+### 3. Perfume Shop: E-Commerce Platform *(May 2026)*
+> Online store for premium perfume with an admin back office | Role: Full-Stack Developer
+> 🔗 [Source code](https://github.com/nhnn3106/shop-perfume) | [Live demo](https://shop-perfume.vercel.app/)
+
+- **Tech Stack:** Java 17, Spring Boot 3, Spring Security, MariaDB, Redis, React 19, TypeScript, Vite, Tailwind CSS, Cloudinary
+- **Key Highlights:**
+  - **5-10x faster APIs:** cached product lists and categories in **Redis**, which also holds sessions and OTP codes and keeps the store responsive when traffic spikes, for example during flash sales.
+  - **Automatic payments:** integrated QR code checkout and instant transaction confirmation through **SePay webhooks**, so orders are confirmed without manual checking.
+  - **Secure sign-in:** JWT authentication with Google OAuth2 login, built on Spring Security.
+  - **Admin back office:** revenue and order dashboards (Chart.js), real-time inventory control, coupon campaigns, and order/product reports exported to Excel and PDF.
+  - **Storefront:** product search and filtering by brand and category, shopping cart, and product reviews. Images are stored and optimized on **Cloudinary**, and the app is deployed on Vercel.
+
+---
+
 ## 🛠️ Technical Skills
 
 | Domain | Technologies & Tools |
