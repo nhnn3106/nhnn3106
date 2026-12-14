@@ -1,0 +1,87 @@
+# Hi, I'm Nguyen Hoai Nhan 👋
+### Full-Stack Developer
+
+[![Email](https://img.shields.io/badge/Email-nnguyennhan365%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:nnguyennhan365@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-nhnn3106-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nhnn3106)
+
+---
+
+## 📌 About Me
+
+Final-year Software Engineering student at **Industrial University of Ho Chi Minh City (IUH)**, looking for a Full-Stack Developer position. For my capstone I built Vector, a logistics platform with 9 backend services and web and mobile clients. This summer I interned at TMA Solutions on a multi-agent system that automates software testing.
+
+- 🔭 **What I work on:** microservices and event-driven backends, route optimization (VRP), payment flows (escrow, COD), real-time features (WebSocket, WebRTC), LLM agents
+- ⚙️ **Main stack:** Java (Spring Boot), TypeScript (NestJS, Next.js, React Native), Python (FastAPI), PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, AWS
+- 🎓 **Education:** IUH, Software Engineering, 2022 – March 2027, GPA 3.36/4.0, three-time Academic Merit Scholarship recipient
+- 🌐 **English:** TOEIC 800 (Listening & Reading)
+
+---
+
+## 💼 Work Experience
+
+### **AI Agent Developer Intern, TMA Solutions** *(Jul 2026 – Sep 2026)*
+
+**QA AI Agent**: a multi-agent system that automates the testing workflow, from reading project requirements and generating test cases to running tests and writing QA reports.
+
+- Built the Document Analysis Agent with **Google ADK 2.0** and **Gemini** to pull structured business rules and the tech stack out of project documents, with **Pydantic** validation for consistent output.
+- Wrote a Strict Validation Checklist (API schemas, test state, UI selectors, UI states, row identifiers) to judge whether a document is ready for automated testing.
+- Added a human-in-the-loop step (Loose Mode) where users review AI assumptions, confirm recommendations and give feedback when information is missing.
+- Implemented anti-hallucination rules for UI selectors, secure file reading with path traversal protection, multi-turn state injection and LLM token usage logging.
+- **Results:** requirement analysis and test spec drafting 60% faster, 95% parsing accuracy on business rules and API schemas, UI selector hallucinations under 5%, 85%+ of suggested test recommendations accepted in review.
+
+**Tech:** Python, Google ADK 2.0, Gemini, Pydantic, YAML, Git
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Vector: Transportation Management System *(Capstone, Jul 2026 – present)*
+> Microservices and events | Role: Full-Stack Developer
+> 🔗 [Backend](https://github.com/nhnn3106/vector-backend) | [Admin web](https://github.com/nhnn3106/vector-admin-web) | [Driver app](https://github.com/nhnn3106/vector-driver-app)
+
+Businesses place delivery orders on the web, the system groups them and picks vehicles, and drivers deliver through a mobile app.
+
+- **Tech Stack:** Spring Boot, NestJS, FastAPI, OR-Tools, RabbitMQ, Redis, PostgreSQL, Next.js, React Native (Expo), WebRTC, Docker, AWS EC2, GitHub Actions
+- Built the backend as **9 services**: Spring Boot (IAM, Order, Payment, Fleet, Storage), NestJS (API Gateway, Dispatcher, Location, Chat) and FastAPI for routing.
+- Dispatch engine: **OR-Tools VRP** on a local **OSRM** instance, a 3D bin-packing check before a vehicle is assigned, and a driver search radius that widens when nobody is nearby.
+- Services talk through **RabbitMQ** (exchange/queue topology, dead-letter exchanges), so order, dispatch, payment and notification states move by events and failed messages can be retried.
+- Payment Service: escrow held and released per delivery stop, COD settlement, platform fee rates by driver tier, financial reports. Idempotent payment keys and a per-order escrow ledger prevent double payouts.
+- Clients: Next.js 16 portals for businesses and admins, and an Expo driver app with live GPS tracking and camera-only delivery photos. Added WebRTC voice calls, WebSocket chat and an LLM assistant that reads Excel/PDF orders and answers financial questions.
+- Load-tested with **JMeter** at 200 concurrent drivers. After resizing the Order Service connection pool, the server error rate dropped to 0.12%.
+- Deployed all 9 services and both clients on **AWS EC2** with a GitHub Actions to Docker Hub pipeline.
+
+---
+
+### 2. Riff: Social Media Platform *(Mar 2026 – May 2026)*
+> Posts, 24-hour stories and instant messaging | Role: Full-Stack Developer
+
+- **Tech Stack:** Spring Boot, Node.js, Express.js, RabbitMQ, Redis, AWS S3, React, React Native
+- Split the backend into Auth, Media and Notification services connected by RabbitMQ events, for example notifying friends when someone publishes a story.
+- Built the Media Service for posts and stories (files on **AWS S3**), friend requests and relationship management through REST APIs.
+- Cached feeds in **Redis**; with caching and indexing, feed loading latency dropped 30-40%.
+- Dead-letter exchanges keep failed Auth and Notification events for retry instead of losing them.
+- Built and deployed the whole system alone: 3 microservices and 2 clients (web and mobile).
+
+---
+
+## 🛠️ Technical Skills
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | Java, JavaScript, TypeScript, Python |
+| **Backend & Frontend** | Spring Boot, NestJS, Node.js, FastAPI, React, Next.js, React Native (Expo) |
+| **Data & Messaging** | PostgreSQL, MongoDB, Redis, RabbitMQ |
+| **Architecture** | Microservices, event-driven design, WebSockets, WebRTC, Google OR-Tools (VRP), OSRM |
+| **Cloud & DevOps** | AWS (EC2, S3), Docker, Nginx, GitHub Actions, JMeter, Git, Postman |
+| **AI** | Google ADK, Gemini, Pydantic |
+| **Also familiar with** | PHP, Laravel, MS SQL Server, DynamoDB |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <a href="https://github.com/nhnn3106">
+    <img src="https://streak-stats.demolab.com/?user=nhnn3106&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
+</div>
