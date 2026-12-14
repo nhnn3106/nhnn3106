@@ -42,13 +42,13 @@ Final-year Software Engineering student at **Industrial University of Ho Chi Min
 Businesses place delivery orders on the web, the system groups them and picks vehicles, and drivers deliver through a mobile app.
 
 - **Tech Stack:** Spring Boot, NestJS, FastAPI, OR-Tools, RabbitMQ, Redis, PostgreSQL, Next.js, React Native (Expo), WebRTC, Docker, AWS EC2, GitHub Actions
-- Built the backend as **9 services**: Spring Boot (IAM, Order, Payment, Fleet, Storage), NestJS (API Gateway, Dispatcher, Location, Chat) and FastAPI for routing.
-- Dispatch engine: **OR-Tools VRP** on a local **OSRM** instance, a 3D bin-packing check before a vehicle is assigned, and a driver search radius that widens when nobody is nearby.
-- Services talk through **RabbitMQ** (exchange/queue topology, dead-letter exchanges), so order, dispatch, payment and notification states move by events and failed messages can be retried.
-- Payment Service: escrow held and released per delivery stop, COD settlement, platform fee rates by driver tier, financial reports. Idempotent payment keys and a per-order escrow ledger prevent double payouts.
-- Clients: Next.js 16 portals for businesses and admins, and an Expo driver app with live GPS tracking and camera-only delivery photos. Added WebRTC voice calls, WebSocket chat and an LLM assistant that reads Excel/PDF orders and answers financial questions.
-- Load-tested with **JMeter** at 200 concurrent drivers. After resizing the Order Service connection pool, the server error rate dropped to 0.12%.
-- Deployed all 9 services and both clients on **AWS EC2** with a GitHub Actions to Docker Hub pipeline.
+- **Key Highlights:**
+  - **Scale test:** load-tested with **JMeter** at **200 concurrent drivers for 30 minutes**, in line with the figures Ahamove has published. Resizing the Order Service connection pool brought the server error rate down to **0.12%**.
+  - **Zero double payouts:** idempotent payment keys and a per-order escrow ledger stop the same COD or escrow payout from running twice. Escrow is held and released per delivery stop, with platform fee rates by driver tier.
+  - **Smart dispatch:** designed and built the engine on **OR-Tools VRP** with a local **OSRM** instance. It runs a 3D bin-packing check before assigning a vehicle and widens the driver search radius when nobody is nearby.
+  - **Resilient event flow:** connected **9 backend services** (Spring Boot, NestJS, FastAPI) through **RabbitMQ** with dead-letter exchanges, so order, dispatch, payment and notification states move by events and failed messages can be retried.
+  - **End-to-end delivery:** built the Next.js 16 business and admin portals and the Expo driver app (live GPS tracking, camera-only delivery photos), plus WebRTC voice calls, WebSocket chat and an LLM assistant that reads Excel/PDF orders and answers financial queries.
+  - **Shipped to production:** all 9 services and both clients run on **AWS EC2**, deployed through a GitHub Actions to Docker Hub pipeline.
 
 ---
 
@@ -57,11 +57,12 @@ Businesses place delivery orders on the web, the system groups them and picks ve
 > 🔗 [Backend](https://github.com/nhnn3106/ott-backend) | [Web](https://github.com/nhnn3106/ott-frontend-web) | [Mobile](https://github.com/nhnn3106/ott-frontend-moblie)
 
 - **Tech Stack:** Spring Boot, Node.js, Express.js, RabbitMQ, Redis, AWS S3, React, React Native
-- Split the backend into Auth, Media and Notification services connected by RabbitMQ events, for example notifying friends when someone publishes a story.
-- Built the Media Service for posts and stories (files on **AWS S3**), friend requests and relationship management through REST APIs.
-- Cached feeds in **Redis**; with caching and indexing, feed loading latency dropped 30-40%.
-- Dead-letter exchanges keep failed Auth and Notification events for retry instead of losing them.
-- Built and deployed the whole system alone: 3 microservices and 2 clients (web and mobile).
+- **Key Highlights:**
+  - **30-40% faster feeds:** cut feed loading latency by **30-40%** with **Redis** caching and database indexing.
+  - **No lost events:** **RabbitMQ** dead-letter exchanges keep failed Auth and Notification events for retry instead of dropping them.
+  - **Event-driven design:** split the backend into 3 microservices (Auth, Media, Notification) that talk through events, for example notifying friends when someone publishes a story.
+  - **Media and social features:** built the Media Service for posts and 24-hour stories with files on **AWS S3**, plus friend requests and relationship management through REST APIs.
+  - **Solo ownership:** built and deployed the whole system alone, 3 microservices and 2 clients (React web, React Native mobile).
 
 ---
 
